@@ -21,6 +21,9 @@ export const PROFILE_DATA: ProfileData = {
   location: SITE_LOCATION,
   shortLocation: SITE_LOCATION,
   portraitSrc: 'images/harikrishnan-portrait.webp',
+  portraitSrcset:
+    'images/harikrishnan-portrait-400.webp 400w, images/harikrishnan-portrait-600.webp 600w, images/harikrishnan-portrait.webp 836w',
+  portraitSizes: '(max-width: 639px) 300px, (max-width: 1023px) 330px, 372px',
   portraitWidth: 836,
   portraitHeight: 1080,
   resumePdfPath: 'resume/Resume_Harikrishnan_GV.pdf',

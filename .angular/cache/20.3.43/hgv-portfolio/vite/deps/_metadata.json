@@ -1,61 +1,61 @@
 {
-  "hash": "1fb0cf93",
-  "configHash": "cd314553",
-  "lockfileHash": "2e3f5084",
-  "browserHash": "40ee7cbf",
+  "hash": "ea7357aa",
+  "configHash": "9bb30d78",
+  "lockfileHash": "a6731fb2",
+  "browserHash": "aec8fb92",
   "optimized": {
     "@angular/common": {
       "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
       "file": "@angular_common.js",
-      "fileHash": "02c99e94",
+      "fileHash": "10982c74",
       "needsInterop": false
     },
     "@angular/common/http": {
       "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
       "file": "@angular_common_http.js",
-      "fileHash": "8b9cfe6c",
+      "fileHash": "4e37b370",
       "needsInterop": false
     },
     "@angular/core": {
       "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "d8af652e",
+      "fileHash": "5fab543d",
       "needsInterop": false
     },
     "@angular/forms": {
       "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
       "file": "@angular_forms.js",
-      "fileHash": "81fc8213",
+      "fileHash": "92b3188e",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "ffbcbbc2",
+      "fileHash": "6b98b4f7",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "235571d9",
+      "fileHash": "7e953cfe",
       "needsInterop": false
     },
     "lucide-angular": {
       "src": "../../../../../../node_modules/lucide-angular/fesm2020/lucide-angular.mjs",
       "file": "lucide-angular.js",
-      "fileHash": "380a51c2",
+      "fileHash": "19168e4d",
       "needsInterop": false
     },
     "rxjs": {
       "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
       "file": "rxjs.js",
-      "fileHash": "f4104929",
+      "fileHash": "67ab4c9d",
       "needsInterop": false
     },
     "zone.js": {
       "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
       "file": "zone__js.js",
-      "fileHash": "722b0bbe",
+      "fileHash": "e3e94d6f",
       "needsInterop": true
     }
   },

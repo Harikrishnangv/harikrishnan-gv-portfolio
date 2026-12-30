@@ -1,4 +1,3 @@
-import { NgOptimizedImage } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   Component,
@@ -32,7 +31,7 @@ import {
 @Component({
   selector: 'hgv-hero-section',
   standalone: true,
-  imports: [NgOptimizedImage, LucideAngularModule],
+  imports: [LucideAngularModule],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section
@@ -250,11 +249,14 @@ import {
             >
               @if (!imageUnavailable()) {
                 <img
-                  [ngSrc]="profile.portraitSrc"
+                  [src]="profile.portraitSrc"
+                  [attr.srcset]="profile.portraitSrcset"
+                  [attr.sizes]="profile.portraitSizes"
                   [alt]="profile.fullName + ' — ' + profile.title"
                   [width]="profile.portraitWidth"
                   [height]="profile.portraitHeight"
-                  priority
+                  fetchpriority="high"
+                  decoding="async"
                   class="h-full w-full object-cover object-[50%_12%]"
                   (error)="imageUnavailable.set(true)"
                 />

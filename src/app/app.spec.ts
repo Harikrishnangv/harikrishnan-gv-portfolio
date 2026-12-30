@@ -1,6 +1,6 @@
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
-import { TestBed } from '@angular/core/testing';
+import { DeferBlockBehavior, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { AppComponent } from '@app/app.component';
 import { APP_ROUTES } from '@app/app.routes';
@@ -36,6 +36,7 @@ describe('HGV Angular Portfolio Integration Suite', () => {
         ArchitectureExplorerComponent,
       ],
       providers: [provideRouter(APP_ROUTES), provideHttpClient(), provideHttpClientTesting()],
+      deferBlockBehavior: DeferBlockBehavior.Playthrough,
     }).compileComponents();
   });
 
@@ -119,12 +120,14 @@ describe('HGV Angular Portfolio Integration Suite', () => {
     expect(window.localStorage.getItem('hgv-theme')).toBe('light');
   });
 
-  it('opens Command Center, verifies Actions, filters items, shows No results, and closes cleanly', () => {
+  it('opens Command Center, verifies Actions, filters items, shows No results, and closes cleanly', async () => {
     const commandService = TestBed.inject(CommandCenterService);
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
 
     commandService.open();
+    fixture.detectChanges();
+    await fixture.whenStable();
     fixture.detectChanges();
 
     const root = fixture.nativeElement as HTMLElement;

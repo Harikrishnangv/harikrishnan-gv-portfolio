@@ -24,6 +24,8 @@ export interface ProfileData {
   readonly location: string;
   readonly shortLocation: string;
   readonly portraitSrc: string;
+  readonly portraitSrcset: string;
+  readonly portraitSizes: string;
   readonly portraitWidth: number;
   readonly portraitHeight: number;
   readonly resumePdfPath: string;

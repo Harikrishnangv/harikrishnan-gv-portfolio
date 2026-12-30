@@ -1,9 +1,10 @@
 import { Routes } from '@angular/router';
+import { HomePage } from './features/home/home.page';
 
 export const APP_ROUTES: Routes = [
   {
     path: '',
-    loadComponent: () => import('./features/home/home.page').then((m) => m.HomePage),
+    component: HomePage,
     title: 'Harikrishnan G V | Java Backend Developer | Spring Boot, REST APIs, Microservices',
   },
   {

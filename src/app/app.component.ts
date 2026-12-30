@@ -1,5 +1,8 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { CommandCenterService } from '@core/services/command-center.service';
+import { ResumeService } from '@core/services/resume.service';
+import { ToastService } from '@core/services/toast.service';
 import { FooterComponent } from '@layout/footer/footer.component';
 import { HeaderComponent } from '@layout/header/header.component';
 import { CommandPaletteComponent } from '@shared/components/command-palette/command-palette.component';
@@ -29,10 +32,21 @@ import { ToastContainerComponent } from '@shared/components/toast/toast.componen
       </main>
 
       <hgv-footer />
-      <hgv-command-palette />
-      <hgv-resume-modal />
-      <hgv-toast-container />
+
+      @defer (when commandService.isOpen()) {
+        <hgv-command-palette />
+      }
+      @defer (when resumeService.modalOpen()) {
+        <hgv-resume-modal />
+      }
+      @defer (when toastService.toasts().length > 0) {
+        <hgv-toast-container />
+      }
     </div>
   `,
 })
-export class AppComponent {}
+export class AppComponent {
+  protected readonly commandService = inject(CommandCenterService);
+  protected readonly resumeService = inject(ResumeService);
+  protected readonly toastService = inject(ToastService);
+}
