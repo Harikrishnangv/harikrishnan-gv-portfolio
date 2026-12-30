@@ -1,52 +1,97 @@
+
 <!doctype html>
 <html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HGV — Harikrishnan G V | Java Backend Developer</title>
+
+    <!-- Primary SEO -->
+    <title>Hari Krishnan G V | Java Backend Developer</title>
     <meta
       name="description"
-      content="Portfolio of Harikrishnan G V (HGV) — Java Backend Developer focused on Spring Boot, REST APIs, database engineering, microservices, and enterprise application development."
+      content="Official portfolio of Hari Krishnan G V, Software Engineer specializing in Java, Spring Boot, REST APIs, MySQL, and backend application development."
     />
-    <meta name="author" content="Harikrishnan G V" />
+    <meta name="author" content="Hari Krishnan G V" />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#071321" />
+
+    <!-- Google Search Console Verification -->
+    <meta
+      name="google-site-verification"
+      content="2jJmM5NxBFbCF1rI9AUtAB0JXyxoufAZB2Ya4Wv4W4I"
+    />
+
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://harikrishnan-gv-portfolio.vercel.app/"
+    />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="HGV — Harikrishnan G V | Java Backend Developer" />
+    <meta
+      property="og:title"
+      content="Hari Krishnan G V | Java Backend Developer"
+    />
     <meta
       property="og:description"
-      content="Engineering reliable systems. Building meaningful experiences. Explore backend architecture, Engineering Lab, and case studies."
+      content="Explore the portfolio, professional experience, and projects of Hari Krishnan G V, a Java Backend Developer specializing in Spring Boot and REST APIs."
     />
-    <meta property="og:site_name" content="HGV Portfolio" />
+    <meta
+      property="og:url"
+      content="https://harikrishnan-gv-portfolio.vercel.app/"
+    />
+    <meta property="og:site_name" content="Hari Krishnan G V Portfolio" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="HGV — Harikrishnan G V | Java Backend Developer" />
+    <meta
+      name="twitter:title"
+      content="Hari Krishnan G V | Java Backend Developer"
+    />
     <meta
       name="twitter:description"
-      content="Java Backend Developer focused on Spring Boot, REST APIs, database engineering, and microservices."
+      content="Java Backend Developer specializing in Java, Spring Boot, REST APIs, and MySQL."
     />
 
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Theme initialization -->
     <script>
       (function () {
         try {
           var saved = localStorage.getItem('hgv-theme');
-          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var theme =
+            saved === 'light' || saved === 'dark' ? saved : 'dark';
+
           document.documentElement.setAttribute('data-theme', theme);
+
           var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) meta.setAttribute('content', theme === 'light' ? '#F6F8FA' : '#071321');
+
+          if (meta) {
+            meta.setAttribute(
+              'content',
+              theme === 'light' ? '#F6F8FA' : '#071321'
+            );
+          }
         } catch (e) {}
       })();
     </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
